@@ -1,0 +1,52 @@
+{
+  "name": "gdrive-upload-library",
+  "version": "1.0.0",
+  "description": "A TypeScript library for easy file and image uploads to Google Drive with OAuth2 authentication.",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "google-drive",
+    "upload",
+    "typescript",
+    "oauth2",
+    "file-upload",
+    "image-upload"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/gdrive-upload-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/gdrive-upload-library/issues"
+  },
+  "homepage": "https://github.com/yourusername/gdrive-upload-library#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "googleapis": "^128.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

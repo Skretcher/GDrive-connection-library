@@ -1,0 +1,14 @@
+- [x] Create package.json
+- [x] Create tsconfig.json
+- [x] Create src/types.ts
+- [x] Create src/auth.ts
+- [x] Create src/upload.ts
+- [x] Create src/list.ts
+- [x] Create src/delete.ts
+- [x] Create src/index.ts
+- [x] Create tsup.config.ts
+- [x] Create README.md
+- [x] Create .gitignore
+- [x] Run build
+- [x] Test in Node and browser
+- [x] Publish to npm
